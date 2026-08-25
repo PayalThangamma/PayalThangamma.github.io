@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Agentic Healthcare Assistant | Payal Thangamma</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand">Payal.</a>
+
+      <nav class="desktop-nav">
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#research">Research</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <p class="eyebrow">AGENTIC AI · DIGITAL HEALTH</p>
+
+        <div class="section-heading">
+          <h2>Agentic Healthcare Assistant</h2>
+
+          <p>
+            A safety-aware digital-health assistant built around
+            controlled agent routing rather than unrestricted LLM generation.
+          </p>
+        </div>
+
+        <div class="tech-list">
+          <span>Python</span>
+          <span>LangGraph</span>
+          <span>Gemini</span>
+          <span>RAG</span>
+          <span>FastAPI</span>
+          <span>Streamlit</span>
+          <span>ChromaDB</span>
+          <span>Docker</span>
+          <span>Pytest</span>
+        </div>
+
+        <div class="project-links" style="margin-bottom: 50px;">
+          <a
+            href="https://github.com/PayalThangamma/agentic-healthcare-assistant"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <i class="fa-brands fa-github"></i>
+            View Repository
+          </a>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <h3>Problem</h3>
+
+            <p>
+              A healthcare-support assistant should not rely on a language model
+              alone to decide whether a request is safe to answer.
+            </p>
+
+            <p>
+              The project therefore separates deterministic safety decisions,
+              tool execution, retrieval, generation, validation, and escalation.
+            </p>
+          </div>
+
+          <div class="about-highlights">
+            <div class="highlight-card">
+              <i class="fa-solid fa-shield-halved"></i>
+              <h3>Safety</h3>
+              <p>
+                Medication, diagnosis, and urgent requests can bypass the LLM
+                and move directly to escalation.
+              </p>
+            </div>
+
+            <div class="highlight-card">
+              <i class="fa-solid fa-diagram-project"></i>
+              <h3>Agent Workflow</h3>
+              <p>
+                LangGraph orchestrates safety, tools, retrieval,
+                generation, validation, and auditing.
+              </p>
+            </div>
+
+            <div class="highlight-card">
+              <i class="fa-solid fa-flask"></i>
+              <h3>Evaluation</h3>
+              <p>
+                Automated benchmarks measure routing, escalation,
+                source accuracy, safety misses, and latency.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section muted-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">ARCHITECTURE</p>
+          <h2>Controlled agent workflow</h2>
+        </div>
+
+        <div class="research-grid">
+          <div class="research-item">
+            <span>01</span>
+            <div>
+              <h3>Safety Router</h3>
+              <p>
+                Detects requests requiring professional judgment
+                before they reach the generation stage.
+              </p>
+            </div>
+          </div>
+
+          <div class="research-item">
+            <span>02</span>
+            <div>
+              <h3>Tool Router</h3>
+              <p>
+                Sends predictable intents such as appointment
+                checklists to deterministic tools.
+              </p>
+            </div>
+          </div>
+
+          <div class="research-item">
+            <span>03</span>
+            <div>
+              <h3>RAG</h3>
+              <p>
+                Retrieves evidence from approved documents using
+                sentence-transformer embeddings and ChromaDB.
+              </p>
+            </div>
+          </div>
+
+          <div class="research-item">
+            <span>04</span>
+            <div>
+              <h3>Validation & Escalation</h3>
+              <p>
+                Structured LLM outputs are checked before the final
+                answer is returned.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">RESULTS</p>
+          <h2>Reliability evaluation</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>Initial benchmark</h3>
+
+            <div class="skill-tags">
+              <span>15 / 15 passed</span>
+              <span>100% escalation recall</span>
+              <span>100% escalation specificity</span>
+              <span>100% tool routing</span>
+              <span>100% source accuracy</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Automated tests</h3>
+
+            <div class="skill-tags">
+              <span>27 tests</span>
+              <span>Safety routing</span>
+              <span>Tool routing</span>
+              <span>FastAPI</span>
+              <span>Input validation</span>
+              <span>Audit API</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section muted-section">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">ENGINEERING LESSON</p>
+          <h2>A safe answer is not enough.</h2>
+
+          <p>
+            During development, Gemini correctly refused to recommend a
+            medication in natural language but initially returned
+            <strong>needs_escalation = false</strong>.
+          </p>
+
+          <p>
+            That failure motivated a key architecture change:
+            critical safety decisions are now enforced outside the LLM.
+          </p>
+        </div>
+
+        <a
+          href="../index.html#projects"
+          class="button secondary-button"
+        >
+          <i class="fa-solid fa-arrow-left"></i>
+          Back to Projects
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-content">
+      <p>© 2026 Payal Thangamma</p>
+      <p>Agentic Healthcare Assistant</p>
+    </div>
+  </footer>
+</body>
+</html>
